@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { usingSampleData } from "@/lib/data";
+import { LogoMark } from "./Logo";
 
 const SPORTS = [
   { name: "Футбол", href: "/", active: true },
@@ -16,8 +17,8 @@ export function Header() {
     <header className="sticky top-0 z-30 border-b border-line bg-bg/90 backdrop-blur">
       <div className="mx-auto flex max-w-5xl items-center gap-4 px-4 py-3">
         <Link href="/" className="flex items-center gap-2 font-extrabold tracking-tight">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent text-bg">⚽</span>
-          <span className="text-lg">{SITE.name}</span>
+          <LogoMark size={36} />
+          <span className="sr-only">{SITE.name}</span>
         </Link>
         <nav className="hidden items-center gap-1 text-sm sm:flex">
           <Link href="/" className="rounded-md px-3 py-1.5 text-slate-200 hover:bg-card">Матчи</Link>
@@ -41,7 +42,7 @@ export function Header() {
       <div className="mx-auto flex max-w-5xl gap-1 overflow-x-auto px-4 pb-2 text-sm no-scrollbar">
         {SPORTS.map((s) =>
           s.active ? (
-            <Link key={s.name} href={s.href!} className="rounded-full bg-accent px-3.5 py-1 font-semibold text-bg">
+            <Link key={s.name} href={s.href!} className="rounded-full bg-accent px-3.5 py-1 font-semibold text-white">
               {s.name}
             </Link>
           ) : (

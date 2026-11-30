@@ -102,7 +102,7 @@ export default async function MatchPage({ params }: Props) {
 
 function FormDots({ form }: { form: FormResult[] }) {
   const style: Record<FormResult, [string, string]> = {
-    W: ["В", "bg-accent text-bg"],
+    W: ["В", "bg-win text-bg"],
     D: ["Н", "bg-slate-500 text-white"],
     L: ["П", "bg-live text-white"],
   };

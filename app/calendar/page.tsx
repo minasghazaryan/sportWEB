@@ -107,7 +107,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
                 const isToday = d === today;
                 const cls = `relative flex aspect-square flex-col items-center justify-center rounded-lg text-sm transition-colors ${
                   selected
-                    ? "bg-accent font-bold text-bg"
+                    ? "bg-accent font-bold text-white"
                     : available
                       ? `bg-card-2 text-white hover:bg-white/10 ${isToday ? "ring-1 ring-accent" : ""}`
                       : "text-muted/50"
@@ -116,7 +116,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: Pro
                   <>
                     <span>{Number(d.slice(8))}</span>
                     {c && c.total > 0 && (
-                      <span className={`text-[10px] leading-none ${selected ? "text-bg/70" : "text-muted"}`}>
+                      <span className={`text-[10px] leading-none ${selected ? "text-white/80" : "text-muted"}`}>
                         {c.total}
                       </span>
                     )}

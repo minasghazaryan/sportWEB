@@ -1,4 +1,4 @@
-# ГолЦентр — футбольный сайт (Next.js)
+# 90+ — футбольный сайт (Next.js)
 
 Russian football match center: live scores, schedule by date, league tables, match pages (events, stats, head-to-head, poll), team pages and search.
 

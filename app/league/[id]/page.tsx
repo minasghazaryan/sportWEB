@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return l ? { title: `${l.name}: таблица, расписание и результаты` } : { title: "Турнир не найден" };
 }
 
-const FORM_COLOR: Record<FormResult, string> = { W: "bg-accent", D: "bg-slate-500", L: "bg-live" };
+const FORM_COLOR: Record<FormResult, string> = { W: "bg-win", D: "bg-slate-500", L: "bg-live" };
 
 export default async function LeaguePage({ params }: Props) {
   const { id } = await params;

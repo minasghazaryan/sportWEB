@@ -23,7 +23,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
           placeholder="Ищите по названию команды"
           className="flex-1 rounded-lg border border-line bg-card px-4 py-2.5 outline-none placeholder:text-muted focus:border-accent"
         />
-        <button className="rounded-lg bg-accent px-5 font-semibold text-bg hover:brightness-110">Найти</button>
+        <button className="rounded-lg bg-accent px-5 font-semibold text-white hover:brightness-110">Найти</button>
       </form>
 
       {!q ? (

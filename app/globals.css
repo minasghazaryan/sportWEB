@@ -6,7 +6,8 @@
   --color-card-2: #18202e;
   --color-line: #232d3d;
   --color-muted: #8b97a8;
-  --color-accent: #22c55e;
+  --color-accent: #ff2d55;
+  --color-win: #22c55e;
   --color-live: #ef4444;
   --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
 }
